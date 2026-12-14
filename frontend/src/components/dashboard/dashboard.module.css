@@ -1,0 +1,102 @@
+/* Home dashboard. One lead number (sales) in a navy panel; everything else is quiet lists. */
+
+.page { display: grid; gap: 20px; }
+
+.intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.date { font-size: 13px; color: var(--label); font-weight: 500; }
+.intro h2 { margin-top: 2px; font-size: 26px; font-weight: 800; letter-spacing: -0.025em; color: var(--heading); }
+
+.segmented { display: inline-flex; padding: 4px; gap: 2px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+.segmented button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--secondary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.segmented button:hover { color: var(--brand); }
+.segmented button[aria-pressed='true'] { background: var(--heading); color: #fff; }
+
+/* lead panel */
+.lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 26px 28px;
+  border-radius: 20px;
+  background: #142040;
+  color: #fff;
+}
+.leadLabel { font-size: 13px; font-weight: 600; color: #aebbea; }
+.leadValue { margin-top: 6px; font-size: clamp(30px, 4.5vw, 46px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.leadHelper { margin-top: 6px; font-size: 13px; color: #aebbea; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+.actions a {
+  min-height: 46px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.actionPrimary { background: #fff; color: #142040; }
+.actionPrimary:hover { background: var(--tint); }
+.actionGhost { color: #fff; border: 1px solid rgba(255, 255, 255, 0.3); }
+.actionGhost:hover { background: rgba(255, 255, 255, 0.1); }
+
+/* metric rows */
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.metric { padding: 18px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+.metricLabel { font-size: 13px; font-weight: 600; color: var(--label); }
+.metricValue { margin-top: 4px; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; color: var(--heading); font-variant-numeric: tabular-nums; }
+.metricWarn { color: var(--warning); }
+.metricHelper { margin-top: 2px; font-size: 13px; color: var(--secondary); }
+
+/* panels */
+.panels { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+.panelHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--border); }
+.panelHead h3 { font-size: 15px; font-weight: 700; color: var(--heading); }
+.panelHead a, .panelHead span { font-size: 13px; font-weight: 600; color: var(--brand); text-decoration: none; }
+.panelHead span { color: var(--label); font-weight: 500; }
+
+.list { list-style: none; }
+.row { display: flex; align-items: center; justify-content: flex-start; gap: 14px; padding: 13px 20px; border-bottom: 1px solid var(--border); }
+.row:last-child { border-bottom: none; }
+.rowMain { min-width: 0; }
+.rowTitle { font-size: 14px; font-weight: 700; color: var(--heading); text-decoration: none; display: block; }
+a.rowTitle:hover { color: var(--brand); }
+.rowSub { margin-top: 1px; font-size: 13px; color: var(--secondary); overflow-wrap: anywhere; }
+.rowEnd { flex: none; text-align: right; font-variant-numeric: tabular-nums; }
+.rowAmount { font-size: 14px; font-weight: 700; color: var(--heading); }
+.rowTime { font-size: 12px; color: var(--muted); }
+
+.overdue { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--danger-bg); color: var(--danger); font-size: 12px; font-weight: 700; }
+.kind { flex: none; width: 64px; text-align: center; padding: 3px 0; border-radius: 8px; font-size: 12px; font-weight: 700; background: var(--tint); color: var(--brand); }
+.kindSale { background: var(--success-bg); color: var(--success); }
+.kindStage { background: var(--warning-bg); color: var(--warning); }
+.activityRow { justify-content: flex-start; }
+.activityRow .rowMain { flex: 1; }
+
+.empty { padding: 28px 20px; text-align: center; color: var(--secondary); font-size: 14px; }
+.error { padding: 12px 16px; border-radius: 12px; background: var(--danger-bg); color: var(--danger); font-size: 14px; }
+
+@media (max-width: 1100px) {
+  .panels { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  .lead { grid-template-columns: 1fr; padding: 22px 20px; }
+  .actions { justify-content: flex-start; }
+  .actions a { flex: 1 1 auto; }
+  .metrics { grid-template-columns: 1fr; }
+  .intro h2 { font-size: 22px; }
+}
