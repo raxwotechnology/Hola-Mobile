@@ -87,7 +87,7 @@ const orderConfirmationEmail = (order, customerName) => {
 
   const rawOrderId = order.invoiceNumber || order._id.toString().slice(-8).toUpperCase();
   const safeOrderIdStr = escapeHtml(rawOrderId);
-  const frontendBase = (process.env.FRONTEND_URL || 'https://max-mobile.vercel.app').replace(/\/$/, '');
+  const frontendBase = (process.env.FRONTEND_URL || 'https://hola-mobile.netlify.app').replace(/\/$/, '');
   const confirmationUrl = `${frontendBase}/order-confirmation/${encodeURIComponent(order._id)}${order.guestToken ? `?token=${order.guestToken}` : ''}`;
 
   return {

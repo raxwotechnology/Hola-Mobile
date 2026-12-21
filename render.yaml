@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: hola-mobile-backend
+    name: hola-mobile
     runtime: node
     rootDir: backend
     buildCommand: npm install
@@ -14,6 +14,6 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: CORS_ORIGINS
-        sync: false
+        value: https://hola-mobile.netlify.app
       - key: FRONTEND_URL
-        sync: false
+        value: https://hola-mobile.netlify.app

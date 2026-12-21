@@ -48,7 +48,7 @@ export const sendWhatsAppInvoice = (order, brandName = 'Mobixa', storePhone = '+
 
   const baseUrl = typeof window !== 'undefined' && !window.location.hostname.includes('localhost') 
     ? window.location.origin 
-    : (process.env.NEXT_PUBLIC_FRONTEND_URL || 'https://max-mobile.vercel.app');
+    : (process.env.NEXT_PUBLIC_FRONTEND_URL || 'https://hola-mobile.netlify.app');
 
   const textMessage = `*${brandName.toUpperCase()} - DIGITAL RECEIPT*
 ----------------------------------------

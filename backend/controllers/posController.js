@@ -1932,7 +1932,7 @@ const sendReceipt = async (req, res, next) => {
         .filter((item) => Array.isArray(item.imei) && item.imei.length > 0)
         .map((item) => `IMEI (${item.name}): ${item.imei.join(', ')}`)
         .join('\n');
-      const baseUrl = (process.env.FRONTEND_URL || 'https://max-mobile.vercel.app').replace(/\/$/, '');
+      const baseUrl = (process.env.FRONTEND_URL || 'https://hola-mobile.netlify.app').replace(/\/$/, '');
       const warrantyImei = order.items?.[0]?.imei?.[0] || invoiceNo;
       const message = await buildPosReceiptMessage(order.totalAmount, {
         customerName: order.customerName || 'Valued Customer',
