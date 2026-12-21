@@ -43,7 +43,7 @@ export default function PurchasingPage() {
   const [isAccessDenied, setIsAccessDenied] = useState(false);
 
   // Suppliers state
-  const [suppliers, setSuppliers] = useState(null);
+  const [suppliers, setSuppliers] = useState([]);
   const [searchSupplier, setSearchSupplier] = useState('');
   const [isSupplierModalOpen, setIsSupplierModalOpen] = useState(false);
   const [editingSupplier, setEditingSupplier] = useState(null);
@@ -372,7 +372,7 @@ export default function PurchasingPage() {
             >
               + Add Supplier
             </Button>
-            <Button variant="secondary" onClick={setIsGrnModalOpen(true)}>
+            <Button variant="secondary" onClick={() => setIsGrnModalOpen(true)}>
               + Receive Goods (GRN)
             </Button>
           </div>

@@ -188,7 +188,7 @@ const EmployeeSalary = () => {
                   </thead>
                   <tbody>
                     {history.map((record) => (
-                      <tr key={record._id} className="cursor-pointer hover:bg-slate-50" onClick={setSelectedRecord(record)}>
+                      <tr key={record._id} className="cursor-pointer hover:bg-slate-50" onClick={() => setSelectedRecord(record)}>
                         <td>
                           {new Date(0, record.month - 1).toLocaleString('en', { month: 'short' })} {record.year}
                         </td>

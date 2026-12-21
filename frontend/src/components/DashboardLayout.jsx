@@ -150,7 +150,7 @@ const DashboardLayout = ({ children, navItems, title }) => {
   const settings = useSettingsStore((s) => s.settings);
   const fetchSettings = useSettingsStore((s) => s.fetchSettings);
   const { selectedStoreId, setSelectedStoreId } = useAdminStoreStore();
-  const [stores, setStores] = useState(null);
+  const [stores, setStores] = useState([]);
   const authUser = user || (mounted && typeof window != 'undefined' ? (() => {
     try {
       const stored = localStorage.getItem('userInfo') || localStorage.getItem('auth-storage');
@@ -262,7 +262,7 @@ const DashboardLayout = ({ children, navItems, title }) => {
           <button
             type="button"
             className="hidden lg:flex p-2 rounded-xl text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer border-0 bg-transparent"
-            onClick={setCollapsed(!collapsed)}
+            onClick={() => setCollapsed(!collapsed)}
             title={collapsed ? 'Expand Sidebar' : 'Collapse Sidebar'}
           >
             <Menu size={18} />
@@ -322,7 +322,7 @@ const DashboardLayout = ({ children, navItems, title }) => {
           <div className="flex items-center gap-1.5 sm:gap-2.5 relative" ref={userMenuRef}>
             <button
               type="button"
-              onClick={setUserMenuOpen(!userMenuOpen)}
+              onClick={() => setUserMenuOpen(!userMenuOpen)}
               className="sm:hidden w-8 h-8 rounded-lg overflow-hidden border border-slate-200 flex-shrink-0 p-0 cursor-pointer bg-transparent"
               aria-label="User menu"
             >

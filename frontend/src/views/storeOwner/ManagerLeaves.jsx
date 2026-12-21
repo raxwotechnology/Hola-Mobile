@@ -19,7 +19,7 @@ const statusColors = {
 };
 
 const ManagerLeaves = ({ navItems = managerNavGroups, title = 'Manager Dashboard' }) => {
-  const [leaves, setLeaves] = useState(null);
+  const [leaves, setLeaves] = useState([]);
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState('all');
   const [roleFilter, setRoleFilter] = useState('all');

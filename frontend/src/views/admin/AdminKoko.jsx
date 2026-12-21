@@ -359,7 +359,7 @@ const AdminKoko = () => {
       </div>
 
       {receiving && (
-        <div className="ds-modal-overlay" onClick={setReceiving(null)}>
+        <div className="ds-modal-overlay" onClick={() => setReceiving(null)}>
           <div className="ds-modal ds-modal-sm" onClick={(e) => e.stopPropagation()}>
             <div className="ds-modal-header">
               <h2 className="ds-modal-title">{receiving === 'bulk' ? `Mark ${selected.size} Koko Payments Received` : 'Koko Payment Received'}</h2>
@@ -405,7 +405,7 @@ const AdminKoko = () => {
                 <input value={form.reference} onChange={(e) => setForm({ ...form, reference: e.target.value })} placeholder="e.g. bank transfer ref" className="ds-input" />
               </div>
               <div className="ds-modal-footer px-0 pb-0">
-                <button type="button" onClick={setReceiving(null)} className="ds-btn ds-btn-ghost">Cancel</button>
+                <button type="button" onClick={() => setReceiving(null)} className="ds-btn ds-btn-ghost">Cancel</button>
                 <button type="submit" disabled={saving} className="ds-btn ds-btn-success">{saving ? 'Saving...' : 'Save'}</button>
               </div>
             </form>

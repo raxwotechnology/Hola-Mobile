@@ -376,7 +376,7 @@ const AdminLetters = () => {
                       <td className="px-5 py-4 text-center">
                         <div className="flex items-center justify-center gap-1.5">
                           <button
-                            onClick={setPreviewLetter(ltr)}
+                            onClick={() => setPreviewLetter(ltr)}
                             className="p-2 rounded-xl bg-blue-50 text-blue-600 hover:bg-blue-600 hover:text-white transition-all cursor-pointer border-0"
                             title="View Letterhead Preview"
                           >

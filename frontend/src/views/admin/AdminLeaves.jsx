@@ -29,7 +29,7 @@ const AdminLeaves = ({ navItems: propNavItems }) => {
   const { user } = useAuthStore();
   const isAdmin = user?.role === 'admin';
   const [leaves, setLeaves] = useState([]);
-  const [employees, setEmployees] = useState(null);
+  const [employees, setEmployees] = useState([]);
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState('all');
   const [roleFilter, setRoleFilter] = useState('all');
@@ -396,7 +396,7 @@ const AdminLeaves = ({ navItems: propNavItems }) => {
           <div className="ds-page-header-right">
             {activeTab === 'requests' && (
               <>
-                <button onClick={setShowAddLeaveModal(true)} className="ds-btn ds-btn-primary">
+                <button onClick={() => setShowAddLeaveModal(true)} className="ds-btn ds-btn-primary">
                   <Calendar size={14} /> Add Leave
                 </button>
                 <button onClick={exportExcel} className="ds-btn ds-btn-secondary ds-btn-sm">
@@ -1185,7 +1185,7 @@ const AdminLeaves = ({ navItems: propNavItems }) => {
               </div>
               <button
                 type="button"
-                onClick={setRejectModal(null)}
+                onClick={() => setRejectModal(null)}
                 className="text-slate-400 hover:text-slate-600 p-1.5 rounded-lg hover:bg-rose-100/50 transition-colors"
               >
                 <X size={18} />

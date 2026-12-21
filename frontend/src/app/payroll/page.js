@@ -40,7 +40,7 @@ const formatMoney = (cents = 0) => {
 
 export default function PayrollPage() {
   const [runs, setRuns] = useState([]);
-  const [advances, setAdvances] = useState(null);
+  const [advances, setAdvances] = useState([]);
   const [rules, setRules] = useState([]);
   const [targets, setTargets] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -399,7 +399,7 @@ export default function PayrollPage() {
           {advances.length === 0 ? (
             <div style={{ padding: 32, textAlign: 'center', color: 'var(--secondary)' }}>
               <p>No salary advances found.</p>
-              <Button variant="primary" onClick={setIsAdvanceModalOpen(true)} style={{ marginTop: 12 }}>
+              <Button variant="primary" onClick={() => setIsAdvanceModalOpen(true)} style={{ marginTop: 12 }}>
                 Request Advance
               </Button>
             </div>
@@ -678,7 +678,7 @@ export default function PayrollPage() {
                 <h3 style={{ margin: 0 }}>Payslip: {selectedPayslip.userId?.name}</h3>
                 <span style={{ fontSize: 12, color: 'var(--secondary)' }}>Period: {selectedPayslip.period}</span>
               </div>
-              <Button variant="secondary" size="sm" onClick={setSelectedPayslip(null)}>
+              <Button variant="secondary" size="sm" onClick={() => setSelectedPayslip(null)}>
                 ✕ Close
               </Button>
             </div>

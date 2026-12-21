@@ -539,7 +539,7 @@ const AdminOrders = ({ navItems: propNavItems }) => {
                 return (
                   <Fragment key={order._id}>
                     <tr
-                      onClick={setExpandedId(isExpanded ? null : order._id)}
+                      onClick={() => setExpandedId(isExpanded ? null : order._id)}
                       className={isExpanded ? 'bg-indigo-50/70' : koko ? 'bg-pink-50/60' : ''}
                       style={koko ? { boxShadow: 'inset 4px 0 0 #ec4899' } : undefined}
                     >

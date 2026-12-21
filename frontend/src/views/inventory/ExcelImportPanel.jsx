@@ -207,7 +207,7 @@ const ExcelImportPanel = ({ storeId, categories, onImportComplete }) => {
               {[{ id: 'products', label: 'General Products' }, { id: 'phones', label: 'Mobile Phones' }].map((t) => (
                 <button
                   key={t.id}
-                  onClick={setImportType(t.id)}
+                  onClick={() => setImportType(t.id)}
                   className={`flex-1 py-3 rounded-xl text-sm font-semibold border-2 transition-all
                     ${importType === t.id ? 'border-primary-blue bg-indigo-50 text-primary-blue' : 'border-card-border text-muted-text hover:bg-gray-50'}`}
                 >

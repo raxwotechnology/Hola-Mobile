@@ -9,7 +9,7 @@ import { adminNavGroups as navItems } from './adminNavItems';
 import DeleteConfirmationModal from '../../components/DeleteConfirmationModal';
 
 const AdminCategories = () => {
-  const [categories, setCategories] = useState(null);
+  const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
   const [showModal, setShowModal] = useState(false);
   const [editingId, setEditingId] = useState(null);

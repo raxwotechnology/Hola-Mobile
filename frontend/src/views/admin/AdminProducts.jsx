@@ -451,7 +451,7 @@ const AdminProducts = () => {
                 <div className="ds-modal ds-modal-xl" onClick={(e) => e.stopPropagation()}>
                   <div className="ds-modal-header">
                     <h2 className="ds-modal-title">{editingId ? 'Edit Product Details' : 'Add New Product'}</h2>
-                    <button onClick={setShowModal(false)} className="ds-btn ds-btn-ghost ds-btn-icon"><X size={18} /></button>
+                    <button onClick={() => setShowModal(false)} className="ds-btn ds-btn-ghost ds-btn-icon"><X size={18} /></button>
                   </div>
                   <div className="ds-modal-body">
                     <form onSubmit={handleSubmit}>

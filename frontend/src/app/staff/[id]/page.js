@@ -66,7 +66,7 @@ export default function StaffDetailPage() {
   });
 
   // History timeline
-  const [history, setHistory] = useState(null);
+  const [history, setHistory] = useState([]);
   const [loadingHistory, setLoadingHistory] = useState(false);
 
   // Meta
@@ -341,7 +341,7 @@ export default function StaffDetailPage() {
           </button>
           <button
             className={`${styles.tabBtn} ${activeTab === 'private_hr' ? styles.tabBtnActive : ''}`}
-            onClick={setActiveTab('private_hr')}
+            onClick={() => setActiveTab('private_hr')}
           >
             Private HR Data
           </button>
@@ -734,7 +734,7 @@ export default function StaffDetailPage() {
                 </div>
 
                 <div style={{ marginTop: 24, display: 'flex', justifyContent: 'flex-end', gap: 12 }}>
-                  <Button variant="secondary" type="button" onClick={setIsPinModalOpen(false)}>
+                  <Button variant="secondary" type="button" onClick={() => setIsPinModalOpen(false)}>
                     Cancel
                   </Button>
                   <Button type="submit">Save POS PIN</Button>

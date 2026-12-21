@@ -23,7 +23,7 @@ const emptyNewForm = {
 
 const ManagerEmployees = ({ navItems = managerNavGroups, title = 'Manager Dashboard' }) => {
   const user = useAuthStore((s) => s.user);
-  const [employees, setEmployees] = useState(null);
+  const [employees, setEmployees] = useState([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
   const [showAddModal, setShowAddModal] = useState(false);

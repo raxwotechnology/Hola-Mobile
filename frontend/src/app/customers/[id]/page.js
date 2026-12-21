@@ -249,7 +249,7 @@ export default function CustomerProfilePage() {
       >
         <button
           id="tab-btn-details"
-          onClick={setActiveTab('details')}
+          onClick={() => setActiveTab('details')}
           style={{
             background: 'none',
             border: 'none',
@@ -267,7 +267,7 @@ export default function CustomerProfilePage() {
         </button>
         <button
           id="tab-btn-history"
-          onClick={setActiveTab('history')}
+          onClick={() => setActiveTab('history')}
           style={{
             background: 'none',
             border: 'none',

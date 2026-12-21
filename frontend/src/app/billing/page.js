@@ -15,7 +15,7 @@ const HeroButton = ({ ghost, ...p }) => <Button variant={ghost ? 'onDark' : 'her
 /** F-20 portal home plus F-02 plan picker, payment and invoices. Owner only (the API returns 403 otherwise). */
 export default function Billing() {
   const [summary, setSummary] = useState(null);
-  const [plans, setPlans] = useState(null);
+  const [plans, setPlans] = useState([]);
   const [invoices, setInvoices] = useState([]);
   const [error, setError] = useState('');
   const [msg, setMsg] = useState('');

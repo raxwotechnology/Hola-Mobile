@@ -13,7 +13,7 @@ import useAuthStore from '../../store/authStore';
 const AdminTradeIn = () => {
   const { user } = useAuthStore();
   const { currency } = useCurrencyStore();
-  const [tradeIns, setTradeIns] = useState(null);
+  const [tradeIns, setTradeIns] = useState([]);
   const [loading, setLoading] = useState(false);
   const [search, setSearch] = useState('');
   const [selectedTradeIn, setSelectedTradeIn] = useState(null);

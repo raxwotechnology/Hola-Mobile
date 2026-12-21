@@ -48,7 +48,7 @@ const roleLabels = {
 const AdminEmployees = ({ navItems: propNavItems }) => {
   const navItems = propNavItems || defaultNavItems;
   const [employees, setEmployees] = useState([]);
-  const [stores, setStores] = useState(null);
+  const [stores, setStores] = useState([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
   const [roleFilter, setRoleFilter] = useState('all');
@@ -618,7 +618,7 @@ const AdminEmployees = ({ navItems: propNavItems }) => {
             <div className="ds-modal-header">
               <h2 className="ds-modal-title">Employee Dossier</h2>
               <button
-                onClick={setViewModalEmployee(null)}
+                onClick={() => setViewModalEmployee(null)}
                 className="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm"
               >
                 <X size={16} />

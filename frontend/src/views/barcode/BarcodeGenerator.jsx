@@ -23,8 +23,8 @@ const DEFAULT_PRINTERS = [
 
 const BarcodeGenerator = () => {
   const { user } = useAuthStore();
-  const [products, setProducts] = useState(null);
-  const [stores, setStores] = useState(null);
+  const [products, setProducts] = useState([]);
+  const [stores, setStores] = useState([]);
   const [selectedStore, setSelectedStore] = useState('all');
   const [search, setSearch] = useState('');
   const [selectedProduct, setSelectedProduct] = useState(null);

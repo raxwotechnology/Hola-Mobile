@@ -49,7 +49,7 @@ export default function NotificationsPage() {
   const [savingTemplate, setSavingTemplate] = useState(false);
 
   // Logs state
-  const [logs, setLogs] = useState(null);
+  const [logs, setLogs] = useState([]);
   const [logStatus, setLogStatus] = useState('');
   const [logChannel, setLogChannel] = useState('');
   const [logSearch, setLogSearch] = useState('');

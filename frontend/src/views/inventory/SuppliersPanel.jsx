@@ -15,7 +15,7 @@ const emptyForm = {
 
 const SuppliersPanel = ({ storeId, stores = [], onStoreChange }) => {
   const user = useAuthStore((s) => s.user);
-  const [suppliers, setSuppliers] = useState(null);
+  const [suppliers, setSuppliers] = useState([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
   const [showModal, setShowModal] = useState(false);
@@ -313,7 +313,7 @@ const SuppliersPanel = ({ storeId, stores = [], onStoreChange }) => {
                 <button type="submit" disabled={saving} className="flex-1 bg-primary-blue text-white py-2.5 rounded-xl font-semibold hover:bg-emerald-600 disabled:opacity-50">
                   {saving ? 'Saving...' : editingId ? 'Update Supplier' : 'Create Supplier'}
                 </button>
-                <button type="button" onClick={setShowModal(false)} className="flex-1 border border-card-border py-2.5 rounded-xl font-semibold text-muted-text hover:bg-gray-50">
+                <button type="button" onClick={() => setShowModal(false)} className="flex-1 border border-card-border py-2.5 rounded-xl font-semibold text-muted-text hover:bg-gray-50">
                   Cancel
                 </button>
               </div>

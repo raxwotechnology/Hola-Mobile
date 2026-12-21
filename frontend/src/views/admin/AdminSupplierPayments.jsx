@@ -13,7 +13,7 @@ import jsPDF from 'jspdf';
 import autoTable from 'jspdf-autotable';
 
 const AdminSupplierPayments = () => {
-  const [suppliers, setSuppliers] = useState(null);
+  const [suppliers, setSuppliers] = useState([]);
   const [loading, setLoading] = useState(false);
   const [search, setSearch] = useState('');
   const [selectedSupplier, setSelectedSupplier] = useState(null);
@@ -23,7 +23,7 @@ const AdminSupplierPayments = () => {
   const [payAmount, setPayAmount] = useState('');
   const [payMethod, setPayMethod] = useState('cash');
   const [payAccountId, setPayAccountId] = useState('');
-  const [accounts, setAccounts] = useState(null);
+  const [accounts, setAccounts] = useState([]);
   const [payDescription, setPayDescription] = useState('');
   const [chequeDetails, setChequeDetails] = useState({ chequeNumber: '', bankName: '', chequeDate: '', accountNumber: '' });
   const [paying, setPaying] = useState(false);

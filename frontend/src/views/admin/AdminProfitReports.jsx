@@ -31,7 +31,7 @@ const AdminProfitReports = ({ navItems: propNavItems }) => {
   const [searchQuery, setSearchQuery] = useState('');
 
   // Categories list
-  const [categories, setCategories] = useState(null);
+  const [categories, setCategories] = useState([]);
 
   // Data states
   const [profitData, setProfitData] = useState(null);

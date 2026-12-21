@@ -21,7 +21,7 @@ const EmployeeDashboard = () => {
   const [loading, setLoading] = useState(false);
   const [onBreak, setOnBreak] = useState(false);
   const [breakData, setBreakData] = useState(null);
-  const [targets, setTargets] = useState(null);
+  const [targets, setTargets] = useState([]);
   const [breakTimer, setBreakTimer] = useState(0);
 
   useEffect(() => {

@@ -145,7 +145,7 @@ const StoreOrders = () => {
             return (
               <button
                 key={status}
-                onClick={setFilter(status)}
+                onClick={() => setFilter(status)}
                 className={`px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider whitespace-nowrap transition-all flex items-center gap-2 cursor-pointer border ${
                   isActive
                     ? 'bg-brand-indigo text-white border-brand-indigo/20 shadow-sm'

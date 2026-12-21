@@ -582,7 +582,7 @@ export default function StaffDirectoryPage() {
                 </div>
 
                 <div style={{ marginTop: 24, display: 'flex', justifyContent: 'flex-end', gap: 12 }}>
-                  <Button variant="secondary" type="button" onClick={setIsAddModalOpen(false)}>
+                  <Button variant="secondary" type="button" onClick={() => setIsAddModalOpen(false)}>
                     Cancel
                   </Button>
                   <Button type="submit">Create Staff Member</Button>

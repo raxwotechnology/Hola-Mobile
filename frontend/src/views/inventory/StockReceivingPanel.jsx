@@ -31,9 +31,9 @@ const StockReceivingPanel = ({ storeId, products }) => {
   const [advanceAmount, setAdvanceAmount] = useState(0);
   const [paymentMethod, setPaymentMethod] = useState('cash');
   const [accountId, setAccountId] = useState('');
-  const [accounts, setAccounts] = useState(null);
+  const [accounts, setAccounts] = useState([]);
   const [nextGrn, setNextGrn] = useState('');
-  const [grnSuggestions, setGrnSuggestions] = useState(null);
+  const [grnSuggestions, setGrnSuggestions] = useState([]);
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [activeTab, setActiveTab] = useState('entry'); // 'entry' or 'return'
   const [prefillReturn, setPrefillReturn] = useState(null);
@@ -282,7 +282,7 @@ const StockReceivingPanel = ({ storeId, products }) => {
 
       {/* GRN Detail Modal */}
       {viewGrn && (
-        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-[100] flex items-center justify-center p-4" onClick={setViewGrn(null)}>
+        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-[100] flex items-center justify-center p-4" onClick={() => setViewGrn(null)}>
           <div className="bg-white rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl" onClick={(e) => e.stopPropagation()}>
             <div className="px-6 py-4 border-b border-card-border flex items-center justify-between sticky top-0 bg-white rounded-t-2xl z-10">
               <div>
@@ -293,7 +293,7 @@ const StockReceivingPanel = ({ storeId, products }) => {
                 <button onClick={() => printVoucher(viewGrn)} className="flex items-center gap-1.5 bg-primary-blue text-white px-4 py-2 rounded-xl text-sm font-semibold hover:bg-emerald-600">
                   <Printer size={15} /> Print
                 </button>
-                <button onClick={setViewGrn(null)} className="p-1.5 rounded-lg hover:bg-gray-100"><X size={20} /></button>
+                <button onClick={() => setViewGrn(null)} className="p-1.5 rounded-lg hover:bg-gray-100"><X size={20} /></button>
               </div>
             </div>
             <div className="p-6 space-y-4">

@@ -13,7 +13,7 @@ import { listHpAgreements, getHpStatement, collectHpInstallment } from '../../li
 import styles from '../staff/staff.module.css';
 
 export default function HpAgreementsPage() {
-  const [agreements, setAgreements] = useState(null);
+  const [agreements, setAgreements] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [success, setSuccess] = useState('');

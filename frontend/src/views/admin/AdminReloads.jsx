@@ -22,8 +22,8 @@ const AdminReloads = ({ navItems: propNavItems }) => {
   );
 
   const [activeTab, setActiveTab] = useState('stocks'); // 'stocks', 'supplier', or 'history'
-  const [reloads, setReloads] = useState(null);
-  const [stocks, setStocks] = useState(null);
+  const [reloads, setReloads] = useState([]);
+  const [stocks, setStocks] = useState([]);
   const [loading, setLoading] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedDate, setSelectedDate] = useState(new Date().toISOString().split('T')[0]);
@@ -257,7 +257,7 @@ const AdminReloads = ({ navItems: propNavItems }) => {
 
               <div className="flex items-center gap-3 w-full md:w-auto justify-end">
                 <button
-                  onClick={setIsAddStockOpen(true)}
+                  onClick={() => setIsAddStockOpen(true)}
                   className="ds-btn ds-btn-primary"
                 >
                   <Plus size={15} /> Add Card Stock / Float

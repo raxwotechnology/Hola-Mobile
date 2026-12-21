@@ -211,7 +211,7 @@ const ManagerTargets = () => {
           <div className="bg-white rounded-2xl w-full max-w-md shadow-2xl" onClick={(e) => e.stopPropagation()}>
             <div className="px-6 py-4 border-b border-card-border flex items-center justify-between">
               <h2 className="text-lg font-bold text-dark-navy">Assign Target</h2>
-              <button onClick={setShowModal(false)} className="p-1.5 rounded-lg hover:bg-gray-100"><X size={20} /></button>
+              <button onClick={() => setShowModal(false)} className="p-1.5 rounded-lg hover:bg-gray-100"><X size={20} /></button>
             </div>
             <form onSubmit={handleCreate} className="p-6 space-y-4">
               <div>

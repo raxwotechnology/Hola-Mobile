@@ -192,7 +192,7 @@ const StoreProducts = () => {
           ].map((t) => (
             <button
               key={t.id}
-              onClick={setActiveTab(t.id)}
+              onClick={() => setActiveTab(t.id)}
               className={`px-4 py-2 text-sm font-semibold rounded-xl transition-colors ${activeTab === t.id ? 'bg-primary-blue text-white' : 'bg-white border border-card-border text-muted-text hover:bg-gray-50'
                 }`}
             >

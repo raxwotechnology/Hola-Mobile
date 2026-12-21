@@ -13,7 +13,7 @@ import { listDeliveryJobs, updateDeliveryStatus, settleCodPayment } from '../../
 import styles from '../staff/staff.module.css';
 
 export default function DeliveryPage() {
-  const [jobs, setJobs] = useState(null);
+  const [jobs, setJobs] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [success, setSuccess] = useState('');

@@ -19,7 +19,7 @@ import styles from '../staff/staff.module.css';
 
 export default function ReloadsPage() {
   const [tab, setTab] = useState('sheets');
-  const [sheets, setSheets] = useState(null);
+  const [sheets, setSheets] = useState([]);
   const [distributorPayments, setDistributorPayments] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');

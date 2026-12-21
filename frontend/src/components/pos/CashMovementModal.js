@@ -81,7 +81,7 @@ export default function CashMovementModal({
               <button
                 type="button"
                 className={`${styles.typeBtn} ${type === 'cash_in' ? styles.typeBtnActiveIn : ''}`}
-                onClick={setType('cash_in')}
+                onClick={() => setType('cash_in')}
               >
                 + Cash In (Pay-In)
               </button>

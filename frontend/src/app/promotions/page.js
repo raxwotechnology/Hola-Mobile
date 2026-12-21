@@ -169,7 +169,7 @@ export default function PromotionsPage() {
           Vouchers & Codes
         </button>
         <button
-          onClick={setTab('rules')}
+          onClick={() => setTab('rules')}
           style={{
             padding: '8px 16px',
             borderRadius: 8,

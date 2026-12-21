@@ -24,7 +24,7 @@ export default function PaymentModal({
 }) {
   const [selectedMethod, setSelectedMethod] = useState('cash');
   const [tenderAmount, setTenderAmount] = useState('');
-  const [payments, setPayments] = useState(null);
+  const [payments, setPayments] = useState([]);
   const [reference, setReference] = useState('');
   const [printReceipt, setPrintReceipt] = useState(true);
   const [smsReceipt, setSmsReceipt] = useState(false);

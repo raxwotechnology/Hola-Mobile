@@ -17,7 +17,7 @@ const emptyForm = {
 
 const AdminSuppliers = () => {
   const [suppliers, setSuppliers] = useState([]);
-  const [stores, setStores] = useState(null);
+  const [stores, setStores] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const { selectedStoreId } = useAdminStoreStore();

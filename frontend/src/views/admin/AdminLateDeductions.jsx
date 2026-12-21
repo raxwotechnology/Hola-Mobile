@@ -8,7 +8,7 @@ import API from '../../services/api';
 import { toast } from 'react-toastify';
 
 const AdminLateDeductions = () => {
-  const [records, setRecords] = useState(null);
+  const [records, setRecords] = useState([]);
   const [loading, setLoading] = useState(true);
   const [employees, setEmployees] = useState(null);
   const [search, setSearch] = useState('');

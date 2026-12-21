@@ -27,7 +27,7 @@ const AdminPhones = () => {
   const [allBrands, setAllBrands] = useState([]);
   const [categories, setCategories] = useState([]);
   const [stores, setStores] = useState([]);
-  const [suppliers, setSuppliers] = useState(null);
+  const [suppliers, setSuppliers] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const { selectedStoreId, setSelectedStoreId } = useAdminStoreStore();
@@ -348,7 +348,7 @@ const AdminPhones = () => {
               ].map((t) => (
                 <button
                   key={t.id}
-                  onClick={setActiveTab(t.id)}
+                  onClick={() => setActiveTab(t.id)}
                   className={`px-4 py-2.5 text-xs uppercase tracking-wider font-bold rounded-xl transition-all whitespace-nowrap ${
                     activeTab === t.id ? 'bg-[#445ee4] text-white shadow-md shadow-[#445ee4]/25' : 'bg-white border border-[#e9edf5] text-[#475467] hover:bg-[#eef2ff] hover:text-[#3454d1]'
                   }`}

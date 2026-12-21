@@ -17,7 +17,7 @@ const now = new Date();
 
 const EmployeeAttendance = () => {
   const { user } = useAuthStore();
-  const [records, setRecords] = useState(null);
+  const [records, setRecords] = useState([]);
   const [activeBreak, setActiveBreak] = useState(null);
   const [loading, setLoading] = useState(true);
   const [month, setMonth] = useState(now.getMonth() + 1);
@@ -181,7 +181,7 @@ const EmployeeAttendance = () => {
                   <Clock size={18} /> Mark Attendance
                 </h2>
                 <button
-                  onClick={setShowAttModal(false)}
+                  onClick={() => setShowAttModal(false)}
                   className="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm"
                 >
                   <X size={16} />

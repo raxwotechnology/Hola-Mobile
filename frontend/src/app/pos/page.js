@@ -73,9 +73,9 @@ export default function PosPage() {
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
-  const [products, setProducts] = useState(null);
+  const [products, setProducts] = useState([]);
   const [customers, setCustomers] = useState([]);
-  const [heldCarts, setHeldCarts] = useState(null);
+  const [heldCarts, setHeldCarts] = useState([]);
   const [isHeldOpen, setIsHeldOpen] = useState(false);
   const [isReturnOpen, setIsReturnOpen] = useState(false);
   const [isCreditMgmtOpen, setIsCreditMgmtOpen] = useState(false);

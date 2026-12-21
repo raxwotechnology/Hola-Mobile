@@ -216,7 +216,7 @@ const AdminBarcodes = () => {
                       </td>
                       <td className="px-5 py-3.5 text-center">
                         <button
-                          onClick={setViewingLog(log)}
+                          onClick={() => setViewingLog(log)}
                           className="inline-flex items-center gap-1.5 bg-blue-50 hover:bg-blue-600 text-blue-600 hover:text-white text-xs font-bold px-3 py-1.5 rounded-xl transition-all shadow-xs cursor-pointer border-0"
                         >
                           <Eye size={14} /> View

@@ -22,7 +22,7 @@ const AdminPayroll = () => {
   const [report, setReport] = useState(null);
   const [tab, setTab] = useState('process'); // 'process' | 'report'
   const [detailsOpen, setDetailsOpen] = useState(null); // 'targets' | 'recovery' | null
-  const [targetDetails, setTargetDetails] = useState(null);
+  const [targetDetails, setTargetDetails] = useState([]);
   const [recoveryDetails, setRecoveryDetails] = useState([]);
   const [adjustmentRow, setAdjustmentRow] = useState(null);
   const [adjustmentForm, setAdjustmentForm] = useState({ label: '', amount: '', note: '' });

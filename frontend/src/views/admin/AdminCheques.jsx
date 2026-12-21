@@ -32,7 +32,7 @@ const AdminCheques = ({ navItems: propNavItems }) => {
   const [deleteModalOpen, setDeleteModalOpen] = useState(false);
   const [itemToDelete, setItemToDelete] = useState(null);
 
-  const [stores, setStores] = useState(null);
+  const [stores, setStores] = useState([]);
   const [accounts, setAccounts] = useState([]);
   const [saving, setSaving] = useState(false);
   const [form, setForm] = useState({

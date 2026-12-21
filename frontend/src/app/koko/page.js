@@ -236,7 +236,7 @@ export default function KokoPage() {
             </div>
 
             <div style={{ marginTop: 20, display: 'flex', gap: 10, justifyContent: 'flex-end' }}>
-              <Button variant="secondary" onClick={setReconcileModal(null)}>
+              <Button variant="secondary" onClick={() => setReconcileModal(null)}>
                 Cancel
               </Button>
               <Button variant="primary" onClick={handleReconcile} disabled={!bankRef}>

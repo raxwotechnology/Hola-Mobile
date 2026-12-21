@@ -81,7 +81,7 @@ const EmployeeProfile = () => {
                   <img src={getImageUrl(user.avatar)} alt="Profile" style={{ width: '6rem', height: '6rem', borderRadius: 'var(--ds-r-lg)', objectFit: 'cover', border: '4px solid rgba(255,255,255,0.2)' }} />
                   <button
                     type="button"
-                    onClick={setShowDeleteConfirm(true)}
+                    onClick={() => setShowDeleteConfirm(true)}
                     style={{ position: 'absolute', top: '-0.5rem', right: '-0.5rem', background: 'var(--ds-badge-red, #ef4444)', color: '#fff', padding: '0.375rem', borderRadius: '50%', border: 'none', cursor: 'pointer', zIndex: 20 }}
                     title="Delete Photo"
                   >

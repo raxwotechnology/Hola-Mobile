@@ -165,7 +165,7 @@ export default function WarrantyPage() {
           Registered Warranties
         </button>
         <button
-          onClick={setTab('rma')}
+          onClick={() => setTab('rma')}
           style={{
             padding: '8px 16px',
             borderRadius: 8,

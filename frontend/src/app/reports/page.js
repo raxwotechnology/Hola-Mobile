@@ -30,7 +30,7 @@ export default function ReportsPage() {
   const [exporting, setExporting] = useState(false);
   const [error, setError] = useState('');
   const [warningMsg, setWarningMsg] = useState('');
-  const [branches, setBranches] = useState(null);
+  const [branches, setBranches] = useState([]);
   const [branchId, setBranchId] = useState('');
 
   // Stable default date states

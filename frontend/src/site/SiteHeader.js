@@ -71,7 +71,7 @@ export default function SiteHeader() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
-  useEffect(() => { setMobile(false); setMega(false); setmobileFeatures(false); }, [path]);
+  useEffect(() => { setMobile(false); setMega(false); setMobileFeatures(false); }, [path]);
   useEffect(() => {
     const close = (e) => {
       if (!btnRef.current?.contains(e.target) && !panelRef.current?.contains(e.target)) setMega(false);
@@ -95,7 +95,7 @@ export default function SiteHeader() {
         <div className="hidden lg:flex items-center gap-1 bg-secondary/50 rounded-full px-1.5 py-1">
           {NAV.map((t) => (t.mega ? (
             <div key={t.path} ref={btnRef} className="relative">
-              <button onClick={setMega(!mega)} aria-expanded={mega} className={`flex items-center gap-1 ${PILL} ${featuresActive ? ON : OFF}`}>
+              <button onClick={() => setMega(!mega)} aria-expanded={mega} className={`flex items-center gap-1 ${PILL} ${featuresActive ? ON : OFF}`}>
                 {t.label}<ChevronDown size={12} className={`transition-transform duration-200 ${mega ? 'rotate-180' : ''}`} />
               </button>
               {mega && (

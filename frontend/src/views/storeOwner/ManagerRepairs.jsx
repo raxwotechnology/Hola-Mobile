@@ -47,7 +47,7 @@ const ManagerRepairs = ({ isAdmin = false, isEmployee = false, navItems: propNav
   const [printJob, setPrintJob] = useState(null); // { repair, type: 'handover' | 'invoice' }
 
   // Reference Data
-  const [technicians, setTechnicians] = useState(null);
+  const [technicians, setTechnicians] = useState([]);
   const [accounts, setAccounts] = useState([]);
   const [stores, setStores] = useState([]);
   const settings = useSettingsStore((s) => s.settings);

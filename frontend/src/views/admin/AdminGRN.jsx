@@ -45,7 +45,7 @@ const AdminGRN = () => {
   const [receivedAt, setReceivedAt] = useState("");
   const [notes, setNotes] = useState("");
   const [items, setItems] = useState([{ productId: "", qty: 1, unitCost: 0 }]);
-  const [history, setHistory] = useState(null);
+  const [history, setHistory] = useState([]);
   const [range, setRange] = useState({ startDate: "", endDate: "" });
   const [grnSearch, setGrnSearch] = useState("");
   const [grnFilter, setGrnFilter] = useState("");
@@ -572,7 +572,7 @@ const AdminGRN = () => {
                     <Printer size={14} /> Print Voucher
                   </button>
                   <button
-                    onClick={setViewGrn(null)}
+                    onClick={() => setViewGrn(null)}
                     className="p-2 rounded-xl hover:bg-red-50 text-gray-400 hover:text-red-500 transition-all"
                   >
                     <X size={20} />

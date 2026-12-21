@@ -12,7 +12,7 @@ import { toast } from 'react-toastify';
 const AdminOvertime = () => {
   const [tab, setTab] = useState('summary');
   const [summary, setSummary] = useState([]);
-  const [records, setRecords] = useState(null);
+  const [records, setRecords] = useState([]);
   const [loading, setLoading] = useState(true);
   const [employees, setEmployees] = useState([]);
   const [showModal, setShowModal] = useState(false);

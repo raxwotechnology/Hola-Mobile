@@ -83,8 +83,8 @@ export default function RepairsBoardPage() {
   const [profile, setProfile] = useState(null);
   const [loading, setLoading] = useState(false);
   const [board, setBoard] = useState({});
-  const [overdueList, setOverdueList] = useState(null);
-  const [branches, setBranches] = useState(null);
+  const [overdueList, setOverdueList] = useState([]);
+  const [branches, setBranches] = useState([]);
   const [technicians, setTechnicians] = useState([]);
   const [selectedBranch, setSelectedBranch] = useState('');
   const [selectedTechnician, setSelectedTechnician] = useState('');

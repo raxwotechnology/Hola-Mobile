@@ -475,7 +475,7 @@ const AdminFinancials = ({ navItems: propNavItems }) => {
             Balance Report
           </button>
           <button
-            onClick={setActiveTab('profit')}
+            onClick={() => setActiveTab('profit')}
             className={`ds-tab-btn ${activeTab === 'profit' ? 'active' : ''}`}
           >
             Profit Reports

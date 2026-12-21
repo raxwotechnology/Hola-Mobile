@@ -49,7 +49,7 @@ const AdminExpenses = ({ navItems: propNavItems }) => {
   const [form, setForm] = useState(emptyForm);
   const [saving, setSaving] = useState(false);
   const [uploading, setUploading] = useState(false);
-  const [stores, setStores] = useState(null);
+  const [stores, setStores] = useState([]);
   const [accounts, setAccounts] = useState([]);
 
   

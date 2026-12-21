@@ -17,7 +17,7 @@ export default function CreditManagementModal({
   onPaymentRecorded,
 }) {
   const [activeTab, setActiveTab] = useState('overdue'); // 'overdue' | 'aging'
-  const [overdueList, setOverdueList] = useState(null);
+  const [overdueList, setOverdueList] = useState([]);
   const [selectedCustomerId, setSelectedCustomerId] = useState('');
   const [agingData, setAgingData] = useState(null);
   const [loading, setLoading] = useState(false);

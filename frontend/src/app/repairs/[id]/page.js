@@ -96,7 +96,7 @@ export default function RepairTicketDetailPage() {
   const [revealingPasscode, setRevealingPasscode] = useState(false);
 
   // Technician assignment
-  const [technicians, setTechnicians] = useState(null);
+  const [technicians, setTechnicians] = useState([]);
   const [selectedTechId, setSelectedTechId] = useState('');
   const [assigningTech, setAssigningTech] = useState(false);
 

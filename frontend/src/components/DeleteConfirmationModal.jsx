@@ -91,7 +91,7 @@ const DeleteConfirmationModal = ({ isOpen, onClose, onConfirm, itemName = 'this 
               />
               <button
                 type="button"
-                onClick={setShowPassword(!showPassword)}
+                onClick={() => setShowPassword(!showPassword)}
                 className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1 rounded-lg transition-colors"
               >
                 {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}

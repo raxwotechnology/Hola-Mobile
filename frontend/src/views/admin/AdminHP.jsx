@@ -37,7 +37,7 @@ const AdminHP = ({ navItems: propNavItems }) => {
       ? managerNavGroups
       : defaultNavItems
   );
-  const [records, setRecords] = useState(null);
+  const [records, setRecords] = useState([]);
   const [loading, setLoading] = useState(false);
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState('all');
@@ -859,7 +859,7 @@ const AdminHP = ({ navItems: propNavItems }) => {
               <h3 className="font-bold text-slate-900 text-base flex items-center gap-2 m-0 text-rose-600">
                 <Lock size={18} /> Confirm HP Invoice Deletion
               </h3>
-              <button onClick={setDeleteModalOpen(false)} className="p-1 text-slate-400 hover:text-slate-600 bg-slate-100 rounded-full border-0 cursor-pointer">
+              <button onClick={() => setDeleteModalOpen(false)} className="p-1 text-slate-400 hover:text-slate-600 bg-slate-100 rounded-full border-0 cursor-pointer">
                 <X size={16} />
               </button>
             </div>

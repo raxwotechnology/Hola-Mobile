@@ -24,7 +24,7 @@ import { adminNavGroups as navItems } from './adminNavItems';
 
 const AdminCustomerHistory = () => {
   const [customers, setCustomers] = useState([]);
-  const [filteredCustomers, setFilteredCustomers] = useState(null);
+  const [filteredCustomers, setFilteredCustomers] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCustomer, setSelectedCustomer] = useState(null);
   const [history, setHistory] = useState(null);

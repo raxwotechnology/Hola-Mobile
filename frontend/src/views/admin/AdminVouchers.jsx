@@ -18,7 +18,7 @@ const emptyForm = {
 };
 
 const AdminVouchers = () => {
-  const [vouchers, setVouchers] = useState(null);
+  const [vouchers, setVouchers] = useState([]);
   const [loading, setLoading] = useState(false);
   const [showModal, setShowModal] = useState(false);
   const [editing, setEditing] = useState(null);
@@ -466,7 +466,7 @@ const AdminVouchers = () => {
 
       {/* Live Voucher Preview & Export Modal */}
       {showVoucherPreviewModal && selectedVoucherForPreview && (
-        <div className="ds-modal-overlay" onClick={setShowVoucherPreviewModal(false)}>
+        <div className="ds-modal-overlay" onClick={() => setShowVoucherPreviewModal(false)}>
           <div className="ds-modal max-w-md text-center" onClick={(e) => e.stopPropagation()}>
             <div className="ds-modal-header relative">
               <h3 className="ds-modal-title absolute">Live Voucher Preview</h3>

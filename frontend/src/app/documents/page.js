@@ -39,7 +39,7 @@ const DEFAULT_APPOINTMENT_TEMPLATE = `<div style="font-family: Arial, sans-serif
 
 export default function DocumentsPage() {
   const [templates, setTemplates] = useState([]);
-  const [issuedDocs, setIssuedDocs] = useState(null);
+  const [issuedDocs, setIssuedDocs] = useState([]);
   const [staffList, setStaffList] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
